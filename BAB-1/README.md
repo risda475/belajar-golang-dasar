@@ -56,4 +56,4 @@ Pada bab ini, saya telah mempelajari dasar pengenalan Golang, melakukan instalas
 
 Materi pembelajaran:
 [SantriKoding - Belajar Golang Dasar #1: Pengenalan & Installasi Golang](https://santrikoding.com/belajar-golang-dasar-1-pengenalan-installasi-golang)
-
+"
